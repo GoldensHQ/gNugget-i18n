@@ -4485,6 +4485,131 @@ Author: {2}</source>
         <source>{} wallpapers</source>
         <translation>обоев: {}</translation>
     </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>No device connected</source>
+        <translation>Устройство не подключено</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connect an Apple device with iOS 26.2+</source>
+        <translation>Подключите устройство Apple с iOS 26.2 или новее</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Continue without a phone</source>
+        <translation>Продолжить без телефона</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Listening for USB</source>
+        <translation>Ожидание подключения по USB</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Scanning USB…</source>
+        <translation>Поиск устройств по USB…</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Waiting for reconnect…</source>
+        <translation>Ожидание переподключения…</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock required</source>
+        <translation>Требуется разблокировка</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Trust required</source>
+        <translation>Требуется подтверждение доверия</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Pairing declined</source>
+        <translation>Подключение отклонено</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock your iPhone</source>
+        <translation>Разблокируйте iPhone</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Trust this computer</source>
+        <translation>Доверьтесь этому компьютеру</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connection was declined</source>
+        <translation>Подключение отклонено</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Waiting for your iPhone</source>
+        <translation>Ожидание вашего iPhone</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Your device is connected via USB, but locked. Enter your passcode to continue.</source>
+        <translation>Устройство подключено по USB, но заблокировано. Введите код-пароль, чтобы продолжить.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Tap “Trust” on your device screen and enter your passcode if prompted.</source>
+        <translation>Нажмите «Доверять» на экране устройства и при необходимости введите код-пароль.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Reconnect the USB cable and tap “Trust” when your device asks.</source>
+        <translation>Переподключите кабель USB и нажмите «Доверять», когда появится запрос на устройстве.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Your device is restarting. Keep the USB cable connected — GoldenNugget will reconnect automatically.</source>
+        <translation>Устройство перезагружается. Не отключайте кабель USB — GoldenNugget подключится автоматически.</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connect USB</source>
+        <translation>Подключите USB</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Plug in with a cable</source>
+        <translation>Соедините кабелем</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock device</source>
+        <translation>Разблокируйте</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Enter your passcode</source>
+        <translation>Введите код-пароль</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Tap Trust</source>
+        <translation>Нажмите «Доверять»</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Allow this computer</source>
+        <translation>Разрешите доступ</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Checking…</source>
+        <translation>Проверка…</translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Automatic USB detection is active · iOS 26.2+</source>
+        <translation>Автоматическое определение по USB активно · iOS 26.2+</translation>
+    </message>
 </context>
 <context>
     <name>PBHelpDialog</name>

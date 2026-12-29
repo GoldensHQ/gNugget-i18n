@@ -3231,6 +3231,131 @@ AirLift only creates NEW files on the device: re-applying the same theme is a no
 {0}</source>
         <translation type="unfinished"></translation>
     </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>No device connected</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connect an Apple device with iOS 26.2+</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Continue without a phone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Listening for USB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Scanning USB…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Waiting for reconnect…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Trust required</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Pairing declined</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock your iPhone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Trust this computer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connection was declined</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Waiting for your iPhone</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Your device is connected via USB, but locked. Enter your passcode to continue.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Tap “Trust” on your device screen and enter your passcode if prompted.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Reconnect the USB cable and tap “Trust” when your device asks.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Your device is restarting. Keep the USB cable connected — GoldenNugget will reconnect automatically.</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Connect USB</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Plug in with a cable</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Unlock device</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Enter your passcode</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Tap Trust</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Allow this computer</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Checking…</source>
+        <translation type="unfinished"></translation>
+    </message>
+    <message>
+        <location filename="../src/gui/ios/connect_placeholder.py"/>
+        <source>Automatic USB detection is active · iOS 26.2+</source>
+        <translation type="unfinished"></translation>
+    </message>
 </context>
 <context>
     <name>PBHelpDialog</name>
